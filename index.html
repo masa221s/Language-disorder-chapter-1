@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Study Hub: Language Disorders in Children | Comprehensive Summary</title>
+    <!-- Google Fonts: Clean, modern, academic sans-serif & serif for hierarchy -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 (free icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f4f7fc;
+            font-family: 'Inter', sans-serif;
+            color: #1a2c3e;
+            line-height: 1.5;
+            padding: 2rem 1.5rem;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        /* header */
+        .hero {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        .hero h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #1e466e, #0f2c44);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            letter-spacing: -0.3px;
+        }
+        .hero .sub {
+            color: #2c6e9e;
+            font-weight: 500;
+            border-bottom: 2px solid #cbdde9;
+            display: inline-block;
+            padding-bottom: 0.3rem;
+            margin-top: 0.5rem;
+        }
+
+        /* layout grid */
+        .dashboard {
+            display: grid;
+            grid-template-columns: 1fr 320px;
+            gap: 2rem;
+        }
+
+        /* main content cards */
+        .card {
+            background: white;
+            border-radius: 28px;
+            box-shadow: 0 10px 25px -5px rgba(0,0,0,0.05), 0 8px 10px -6px rgba(0,0,0,0.02);
+            padding: 1.5rem 2rem;
+            margin-bottom: 2rem;
+            transition: all 0.2s ease;
+            border: 1px solid #e2edf2;
+        }
+        .card:hover {
+            box-shadow: 0 20px 30px -12px rgba(0,0,0,0.1);
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border-left: 6px solid #2c7da0;
+            padding-left: 1rem;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+            font-size: 1.6rem;
+            color: #1f5068;
+        }
+        .section-title i {
+            font-size: 1.7rem;
+            color: #2c7da0;
+        }
+
+        .term-block {
+            background: #f9fdfe;
+            border-radius: 20px;
+            padding: 1rem 1.4rem;
+            margin: 1rem 0;
+            border-left: 4px solid #61a5c2;
+        }
+        .eng-term {
+            font-family: 'Merriweather', monospace;
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: #0b3b4f;
+            letter-spacing: -0.2px;
+            background: #eef3f7;
+            display: inline-block;
+            padding: 0.2rem 0.8rem;
+            border-radius: 30px;
+        }
+        .arabic-exp {
+            margin-top: 0.6rem;
+            color: #2d3e4b;
+            font-size: 0.98rem;
+            line-height: 1.55;
+        }
+        .highlight {
+            background: #eaf6fb;
+            padding: 0.1rem 0.2rem;
+            border-radius: 8px;
+            font-weight: 500;
+            color: #005f73;
+        }
+        .bullet-list {
+            padding-left: 1.5rem;
+            margin: 1rem 0;
+        }
+        .bullet-list li {
+            margin: 0.6rem 0;
+        }
+
+        /* mind map style */
+        .mindmap {
+            background: #ffffffea;
+            border-radius: 28px;
+            padding: 1.2rem;
+            border: 1px solid #cfe2eb;
+            box-shadow: 0 6px 12px -8px rgba(0,0,0,0.1);
+        }
+        .mindmap h3 {
+            font-size: 1.3rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 1rem;
+            color: #1f5068;
+        }
+        .map-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+        .map-node {
+            background: #f0f6fa;
+            border-radius: 20px;
+            padding: 0.8rem 1rem;
+            font-weight: 600;
+        }
+        .map-sub {
+            padding-left: 1.2rem;
+            margin-top: 0.4rem;
+            font-weight: 400;
+            font-size: 0.85rem;
+            color: #2c5a6e;
+        }
+
+        .sidebar {
+            position: sticky;
+            top: 1.5rem;
+            align-self: start;
+        }
+        .info-widget {
+            background: white;
+            border-radius: 28px;
+            padding: 1.5rem;
+            margin-bottom: 1.8rem;
+            border: 1px solid #e2edf2;
+        }
+        .clinical-marker {
+            background: #eef2f5;
+            border-radius: 20px;
+            padding: 0.8rem;
+            margin: 0.8rem 0;
+        }
+
+        hr {
+            margin: 1rem 0;
+            border: 0;
+            height: 1px;
+            background: linear-gradient(to right, #cbdde9, transparent);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 2.5rem;
+            padding: 1.2rem;
+            font-size: 0.8rem;
+            color: #5a7c8c;
+            border-top: 1px solid #cfe2eb;
+        }
+
+        @media (max-width: 900px) {
+            .dashboard {
+                grid-template-columns: 1fr;
+            }
+            .sidebar {
+                position: static;
+            }
+            body {
+                padding: 1rem;
+            }
+            .card {
+                padding: 1.2rem;
+            }
+        }
+        .badge {
+            background: #d9eaf1;
+            border-radius: 40px;
+            padding: 0.2rem 0.7rem;
+            font-size: 0.7rem;
+            font-weight: 600;
+            color: #1f5e7e;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="hero">
+        <h1><i class="fas fa-brain"></i> Language Disorders in Children </h1>
+        <div class="sub">Comprehensive Detailed Summary · Key Terminology · Clinical Markers</div>
+    </div>
+
+    <div class="dashboard">
+        <!-- MAIN CONTENT: DETAILED EXPLANATIONS + ALL INFO -->
+        <div class="main-content">
+            <!-- CARD 1: General view & causes -->
+            <div class="card">
+                <div class="section-title"><i class="fas fa-globe"></i> <span>1. General View & Etiology</span></div>
+                <p><strong class="eng-term">Language disorder</strong> is a communication disorder involving impaired comprehension and/or use of verbal/nonverbal language. It affects <strong>form</strong> (phonology, morphology, syntax), <strong>content</strong> (vocabulary), and/or <strong>function</strong> (pragmatics). Impacts speaking, listening, reading, writing. Not explained by hearing loss, autism, or lack of exposure. Synonyms: <strong class="eng-term">Specific Language Impairment (SLI)</strong> and <strong class="eng-term">Developmental Language Disorder (DLD)</strong>. Persists into adulthood.</p>
+                <div class="arabic-exp"><i class="fas fa-language"></i> <strong>الشرح بالعربية:</strong> اضطراب اللغة هو اضطراب تواصل يشمل ضعف في فهم و/أو استخدام اللغة المنطوقة أو غير المنطوقة. قد يؤثر على شكل اللغة (الأصوات، الصرف، النحو)، محتوى اللغة (المفردات)، و/أو وظيفة اللغة في التواصل (البراجماتيا). يؤثر على التحدث والاستماع والقراءة والكتابة. لا تفسره حالات أخرى كفقدان السمع أو التوحد. يسمى أيضاً SLI أو DLD ويستمر تأثيره حتى مرحلة البلوغ.</div>
+                
+                <div class="term-block">
+                    <span class="eng-term">What causes language disorder? DLD as neurodevelopmental disorder</span>
+                    <div class="arabic-exp">اضطراب اللغة النمائي (DLD) هو اضطراب عصبي نمائي ناتج عن تفاعلات معقدة بين الجينات والبيئة تغير نمو الدماغ. الأسباب الدقيقة غير معروفة. يميل للوراثة العائلية: 50-70% من الأطفال المصابين بـ DLD لديهم فرد من العائلة مصاب. تعلّم أكثر من لغة في وقت واحد <strong>لا يسبب</strong> DLD، لكنه يؤثر على جميع اللغات التي يتحدث بها الطفل. الطفل متعدد اللغات مع DLD لا يعاني أكثر من أحادي اللغة مع DLD.</div>
+                </div>
+            </div>
+
+            <!-- CARD 2: Delay vs Disorder + Late Talkers & Late Bloomers -->
+            <div class="card">
+                <div class="section-title"><i class="fas fa-child"></i> <span>2. Delay vs. Disorder & Late Talkers / Bloomers</span></div>
+                <p><span class="eng-term">Language delay:</span> temporary lags, milestones in expected order but slower pace, often catches up with support. <span class="eng-term">Language disorder:</span> lifelong neurodevelopmental, atypical sequence (skipping steps, unique behaviours). <strong>Early intervention</strong> is critical for both.</p>
+                <div class="arabic-exp"><strong>التأخر اللغوي:</strong> تباطؤ مؤقت مع ترتيب نمائي طبيعي، قد يتغلب عليه بالدعم. <strong>الاضطراب اللغوي:</strong> حالة عصبية نمائية مدى الحياة، تسلسل غير نمطي. التدخل المبكر مهم جداً.</div>
+                <hr>
+                <div><i class="fas fa-clock"></i> <strong class="eng-term">Late Talkers</strong> — limited early vocabulary & delayed expressive language. Identified via parent report (expressive vocabulary). Some include mild receptive impairment, others use label only for expressive delay (then called <strong class="eng-term">late bloomers</strong>).</div>
+                <div class="arabic-exp">المتأخرون في الكلام: مفردات محدودة مبكرة وتأخر في اللغة التعبيرية. يتم تحديدهم بناءً على تقارير الأهل. بعض المحترفين يضمون ضعف استقبال بسيط، وآخرون يقتصرون على التعبير فقط ويسمونهم "المتأخرون المتفتحون" (late bloomers).</div>
+                <div class="term-block">
+                    <span class="eng-term">Late bloomers</span>
+                    <div class="arabic-exp">حوالي عمر سنتين: الفهم طبيعي لكن كلمات قليلة وتراكيب أقل. بين 50%-75% "يتغلبون" على التأخر بعمر 3 سنوات، أما الـ 25-50% المتبقين فيظهر لديهم تأخر تعبيري لسنوات.</div>
+                </div>
+                <div class="term-block">
+                    <span class="eng-term">Identification criteria for late talkers (Fenson et al., 2007)</span>
+                    <ul class="bullet-list">
+                        <li>Child uses <50 words <strong>AND</strong> parents concerned OR had ≥6 ear infections during first 2 years.</li>
+                        <li>Child uses >50 words but not combining into phrases <strong>AND</strong> parents concerned OR ≥6 ear infections.</li>
+                    </ul>
+                    <div class="arabic-exp">معايير الإحالة: أقل من 50 كلمة في عمر سنتين مع قلق الأهل أو وجود 6 التهابات أذن فأكثر. أو أكثر من 50 كلمة لكن بدون دمج في عبارات مع نفس الشروط.</div>
+                </div>
+                <div><span class="eng-term">Other criteria:</span> scores below 10th percentile on standardized language measure at 24 months, or below 15th percentile between 18-23 months (Rescorla & Achenbach, 2002).</div>
+            </div>
+
+            <!-- CARD 3: Age terms, mental age, language age & critical diagnoses -->
+            <div class="card">
+                <div class="section-title"><i class="fas fa-chart-line"></i> <span>3. Essential Age Terms: MA, CA, LA</span></div>
+                <ul class="bullet-list">
+                    <li><span class="eng-term">Mental Age (MA):</span> level of functioning on cognitive/intellectual tasks.</li>
+                    <li><span class="eng-term">Chronological Age (CA):</span> calendar age since birth.</li>
+                    <li><span class="eng-term">Language Age (LA):</span> language performance level.</li>
+                </ul>
+                <div class="arabic-exp"><strong>العمر العقلي (MA):</strong> مستوى الأداء المعرفي. <strong>العمر الزمني (CA):</strong> العمر حسب التاريخ. <strong>العمر اللغوي (LA):</strong> مستوى أداء اللغة.</div>
+                <div class="term-block">
+                    <strong>Examples from slides (important for diagnosis):</strong><br>
+                    - CA=5y, LA=3y6m → delay 18 months relative to CA.<br>
+                    - LA=4;6, MA=6;0 → MA > LA: language weaker than expected for cognitive level.<br>
+                    - LA=4;2, CA=4;0 → age-appropriate skills.<br>
+                    - CA=7y, MA=4y, LA=4;2 → LA = MA but significantly below CA → what diagnosis? Language disorder consistent with cognitive delay but overall impairment.
+                </div>
+            </div>
+
+            <!-- CARD 4: SLI / DLD clinical definition & markers -->
+            <div class="card">
+                <div class="section-title"><i class="fas fa-stethoscope"></i> <span>4. Specific Language Impairment (SLI) & Clinical Markers</span></div>
+                <p><span class="eng-term">Specific Language Impairment (SLI)</span> = language impairment without neurological, emotional, cognitive or sensory deficits. <span class="eng-term">Primary Language Impairment</span> acknowledges possible weaknesses in working memory, executive functions, attention, motor coordination.</p>
+                <p><strong class="eng-term">Developmental Language Disorder (DLD)</strong> diagnostic criteria (DSM-5 style, F80.9): Persistent difficulties in acquisition/use across modalities, reduced vocabulary, limited sentence structure, impairments in discourse. Abilities substantially below age, early onset, not due to other conditions.</p>
+                <div class="arabic-exp">SLI = وجود اضطراب لغوي دون أدلة على عجز عصبي أو حسي أو عاطفي أو معرفي. الاضطراب اللغوي الأولي قد يكون مصحوباً بضعف الذاكرة العاملة، الانتباه، التنسيق الحركي. معايير DSM تشمل صعوبات مستمرة في المفردات وبنية الجملة والخطاب، تبدأ مبكراً وليست ناتجة عن إعاقة فكرية أو سمعية.</div>
+                
+                <div class="mindmap" style="margin-top: 1rem;">
+                    <h3><i class="fas fa-map-signs"></i> Clinical Markers for SLI (Assessment)</h3>
+                    <div class="map-grid">
+                        <div class="map-node"><i class="fas fa-verb"></i> a) Grammatical forms: verb tense morphology</div>
+                        <div class="map-sub">Toddlers/preschoolers with SLI slower to develop tense marking; not adult-like even by age 8. Tense emerges 2-4 years, thus strong candidate marker.</div>
+                        <div class="map-node"><i class="fas fa-repeat"></i> b) Nonword repetition (NWR)</div>
+                        <div class="map-sub">Repeat nonsense words; children with SLI perform worse than TD peers. Strong discriminant marker. Originally used age 5+, now adapted for age 2+ (but less reliable with speech sound errors). Syllable Repetition Test (Shriberg) uses early consonants/vowels.</div>
+                        <div class="map-node"><i class="fas fa-comment-dots"></i> c) Sentence recall (sentence repetition)</div>
+                        <div class="map-sub">Relies on morphosyntactic knowledge in long-term memory. If sentence contains elements beyond child's level, they omit or change elements. Helps identify SLI risk.</div>
+                    </div>
+                </div>
+                <div class="arabic-exp"><strong>العلامات الإكلينيكية لـ SLI:</strong> (1) صيغ الفعل والزمن: الأطفال يتأخرون في تصريف الأفعال حتى بعد 8 سنوات. (2) تكرار الكلمات غير الحقيقية: أداء ضعيف جداً مقارنة بأقرانهم. (3) تذكر الجمل: الاعتماد على المعرفة النحوية؛ عند تجاوز السعة يتغيرون أو يحذفون عناصر مما يشير لاضطراب.</div>
+            </div>
+
+            <!-- CARD 5: Primary vs secondary language impairment & topics covered -->
+            <div class="card">
+                <div class="section-title"><i class="fas fa-tasks"></i> <span>5. Primary vs. Secondary & Covered Populations</span></div>
+                <p><span class="eng-term">Secondary language impairment:</span> language impairment due to another disorder (autism, intellectual disability, Down syndrome, auditory impairments). Those children are not referred to as having language delay but rather language impairment secondary to a disorder.</p>
+                <div class="arabic-exp">الاضطراب اللغوي الثانوي: يحدث نتيجة اضطراب آخر مثل التوحد، الإعاقة الذهنية، متلازمة داون، إعاقات سمعية. لا يسمى تأخراً لغوياً بل اضطراب لغوي ثانوي لاضطراب كذا.</div>
+                <div class="term-block">
+                    <span class="eng-term">Topics covered in the course (from slide 5):</span>
+                    <ul class="bullet-list">
+                        <li>Specific Language Impairment (SLI)</li>
+                        <li>Learning disabilities</li>
+                        <li>Intellectual disabilities</li>
+                        <li>Down syndrome</li>
+                        <li>ASD (autism spectrum disorder)</li>
+                        <li>Auditory impairments</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- CARD 6: Late Talkers vs Late Bloomers - differentiation markers -->
+            <div class="card">
+                <div class="section-title"><i class="fas fa-exchange-alt"></i> <span>6. Differentiating Late Talkers vs Late Bloomers</span></div>
+                <p><strong>No definitive way to differentiate</strong> but several markers suggest persisting deficits:</p>
+                <ul class="bullet-list">
+                    <li>Delay in early <strong class="eng-term">receptive language skills</strong></li>
+                    <li>Delay in use of <strong class="eng-term">communicative gestures</strong> (pointing) and <strong class="eng-term">symbolic gestures</strong> (finger to lips for "quiet")</li>
+                </ul>
+                <div class="arabic-exp">لا توجد طريقة قاطعة للتمييز بين المتأخرين في الكلام والمتأخرين المتفتحين، لكن مؤشرات استمرار الخلل: تأخر مبكر في مهارات الاستقبال اللغوي، تأخر في استخدام الإيماءات التواصلية (الإشارة) والإيماءات الرمزية.</div>
+                <div class="term-block">
+                    <span class="eng-term">Important definitions (slide 16):</span>
+                    <ul class="bullet-list">
+                        <li><strong>Late talkers:</strong> children with early language delays that persist past age 4 years.</li>
+                        <li><strong>Late bloomers:</strong> early delays between 12-24 months but by age 4 make substantial gains and no longer appear delayed.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- CARD 7: NWR details & Sentence recall mechanics -->
+            <div class="card">
+                <div class="section-title"><i class="fas fa-microphone-alt"></i> <span>7. Advanced: NWR & Sentence Recall Nuances</span></div>
+                <p><span class="eng-term">Nonword repetition (NWR)</span> — strong clinical marker. Children with SLI perform much worse. Tasks were limited to ages 5+ but now used with children as young as 2 years. However, reliability low for children with speech sound errors → <strong>Syllable Repetition Test (SRT)</strong> uses only four early consonants + one early vowel.</p>
+                <div class="arabic-exp">تكرار غير الكلمات: علامة إكلينيكية قوية. كان مقيداً بعمر 5+ لكن استُخدم مع عمر سنتين. غير موثوق عند الأطفال مع أخطاء صوتية؛ لذلك طور Shriberg اختبار تكرار المقاطع باستخدام أصوات مبكرة.</div>
+                <p><span class="eng-term">Sentence recall (sentence imitation):</span> when sentence length exceeds short-term memory but within comprehension, children with typical language imitate correctly. If morphosyntactic structures are beyond their level → they omit or change elements. Useful to identify children at risk for SLI.</p>
+                <div class="arabic-exp">تذكر الجمل: إذا تجاوز طول الجملة الذاكرة قصيرة المدى ولكنها ضمن مستوى الفهم، يكررها الطفل العادي بشكل صحيح. أما إذا احتوت على تراكيب نحوية متقدمة فسيقوم الطفل المصاب باضطراب لغوي بالحذف أو التغيير، مما يساعد في التعرف على SLI.</div>
+            </div>
+
+            <!-- CARD 8: Diagnostic criteria DSM style & persistent difficulties -->
+            <div class="card">
+                <div class="section-title"><i class="fas fa-diagnoses"></i> <span>8. DSM-5 Criteria (F80.9) – DLD / Language Disorder</span></div>
+                <ul class="bullet-list">
+                    <li>A. Persistent difficulties in acquisition/use across modalities due to deficits in: (1) reduced vocabulary, (2) limited sentence structure, (3) impairments in discourse.</li>
+                    <li>B. Language abilities substantially below expected age → functional limitations in communication, social, academics, occupation.</li>
+                    <li>C. Onset in early developmental period.</li>
+                    <li>D. Not attributable to hearing/sensory/motor/neurological conditions, nor better explained by intellectual disability.</li>
+                </ul>
+                <div class="arabic-exp">المعايير الأساسية حسب الدليل التشخيصي: صعوبات مستمرة في اكتساب واستخدام اللغة عبر الوسائط (نقص المفردات، محدودية تركيب الجمل، ضعف الخطاب)، القدرات اللغوية أقل بكثير من العمر، البداية المبكرة، وعدم تفسيرها بحالات أخرى.</div>
+            </div>
+        </div>
+
+        <!-- SIDEBAR: key terms glossary & quick facts -->
+        <div class="sidebar">
+            <div class="info-widget">
+                <h3><i class="fas fa-graduation-cap"></i> Master Glossary</h3>
+                <div class="clinical-marker"><span class="eng-term">SLI</span><div class="arabic-exp">Specific Language Impairment: اضطراب لغوي دون عجز عصبي أو حسي أو معرفي</div></div>
+                <div class="clinical-marker"><span class="eng-term">DLD</span><div class="arabic-exp">Developmental Language Disorder: مرادف حديث لـ SLI</div></div>
+                <div class="clinical-marker"><span class="eng-term">Late talker</span><div class="arabic-exp">تأخر لغوي يستمر بعد 4 سنوات</div></div>
+                <div class="clinical-marker"><span class="eng-term">Late bloomer</span><div class="arabic-exp">يتغلب على التأخر المبكر بعمر 4 سنوات</div></div>
+                <div class="clinical-marker"><span class="eng-term">Nonword repetition (NWR)</span><div class="arabic-exp">تكرار كلمات لا معنى لها، علامة إكلينيكية قوية</div></div>
+                <div class="clinical-marker"><span class="eng-term">Sentence recall</span><div class="arabic-exp">تذكر/تقليد الجمل، يعكس المعرفة النحوية</div></div>
+                <div class="clinical-marker"><span class="eng-term">Mental Age (MA)</span><div class="arabic-exp">العمر العقلي / مستوى المعرفي</div></div>
+                <div class="clinical-marker"><span class="eng-term">Chronological Age (CA)</span><div class="arabic-exp">العمر الزمني</div></div>
+                <div class="clinical-marker"><span class="eng-term">Language Age (LA)</span><div class="arabic-exp">العمر اللغوي (أداء اللغة)</div></div>
+                <div class="clinical-marker"><span class="eng-term">Verb tense morphology</span><div class="arabic-exp">صرف الزمن الفعلي، علامة مبكرة لـ SLI</div></div>
+            </div>
+            <div class="info-widget">
+                <h3><i class="fas fa-lightbulb"></i> Exam Keys & Highlights</h3>
+                <ul class="bullet-list" style="margin:0; padding-left:1rem;">
+                    <li><i class="fas fa-check-circle" style="color:#2c7da0;"></i> 50-70% of children with DLD have family member with disorder.</li>
+                    <li><i class="fas fa-check-circle"></i> Multilingualism does NOT cause DLD.</li>
+                    <li><i class="fas fa-check-circle"></i> Late talkers criteria: <50 words at age 2 OR no phrases + parental concern/ear infections.</li>
+                    <li><i class="fas fa-check-circle"></i> Clinical markers for SLI: <strong>verb tense morphology, NWR, sentence recall</strong>.</li>
+                    <li><i class="fas fa-check-circle"></i> Primary vs secondary: secondary due to ASD, ID, Down syndrome etc.</li>
+                    <li><i class="fas fa-check-circle"></i> NWR accuracy drops significantly for SLI children; Syllable Repetition Test avoids speech sound confounds.</li>
+                    <li><i class="fas fa-check-circle"></i> Sentence recall → omission/change of grammatical elements indicates impairment.</li>
+                </ul>
+            </div>
+            <div class="info-widget">
+                <h3><i class="fas fa-brain"></i> Mind Map Summary</h3>
+                <div class="map-node" style="background:#e4f0f5;">Language Disorder (DLD/SLI)</div>
+                <div class="map-sub">↳ Form (phon/morph/syn) · Content (vocab) · Use (pragmatics)</div>
+                <div class="map-node" style="margin-top:8px;">Assessment markers</div>
+                <div class="map-sub">1. Verb tense 2. NWR 3. Sentence recall</div>
+                <div class="map-node">Late Talkers vs Late Bloomers</div>
+                <div class="map-sub">Differentiate via receptive language & gesture delay</div>
+                <div class="map-node">Age comparisons: CA, MA, LA</div>
+                <div class="map-sub">LA < CA = delay; LA = MA but < CA = cognitive-consistent delay</div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        Designed by Masa Al-Mahasneh |  Language Disorders.
+    </footer>
+</div>
+</body>
+</html>
